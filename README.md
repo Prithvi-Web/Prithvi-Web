@@ -8,7 +8,7 @@
 
 ### At a glance
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=32fe190f"/><img src="assets/stats.svg?v=b200ac1b" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9ffe3623"/><img src="assets/stats.svg?v=116c7f82" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
 ### Featured
 
@@ -30,6 +30,6 @@
 
 ### Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=70c8c82f"/><img src="assets/calendar.svg?v=3b20fa38" alt="Contribution calendar for the past year" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=5af4f133"/><img src="assets/calendar.svg?v=20c0dbc4" alt="Contribution calendar for the past year" width="100%"/></picture>
 
 <sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>
