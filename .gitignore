@@ -1,2 +1,6 @@
-scripts/.cache/
 preview.html
+preview2.html
+.claude/
+.gstack/
+.tempest/
+__pycache__/

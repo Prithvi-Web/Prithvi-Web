@@ -1,99 +1,35 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Prithvi Vinay" width="100%"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=24fc4981"/><img src="assets/hero.svg?v=b0da3200" alt="Prithvi Vinay. Student builder shipping real products." width="100%"/></picture>
 
-<a href="https://github.com/Prithvi-Web">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=30D158&center=true&vCenter=true&width=760&height=44&lines=root%40vinay%3A~%23+whoami;Building+software+people+actually+use;Access+granted.+Welcome+to+my+system.;Shipping+late+at+night+and+on+weekends" alt="typing intro"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/github/followers/Prithvi-Web?style=for-the-badge&labelColor=000000&color=30d158&logo=github" alt="followers"/>
-<img src="https://img.shields.io/github/stars/Prithvi-Web/TreeMap-Disk-Visualizer?style=for-the-badge&labelColor=000000&color=30d158&logo=github" alt="TreeMap stars"/>
-<img src="https://komarev.com/ghpvc/?username=Prithvi-Web&style=for-the-badge&labelColor=000000&color=30d158&label=PROFILE+VIEWS" alt="views"/>
-
-<br/><br/>
-
-<img src="assets/decode.svg" alt="decoding" width="100%"/>
-
-<br/><br/>
-
-<img src="assets/everest.svg" alt="Mount Everest drawn out of 0s and 1s" width="100%"/>
-<sub>Everest, Lhotse and Nuptse, drawn one bit at a time</sub>
+<img src="https://komarev.com/ghpvc/?username=Prithvi-Web&label=Profile%20views&color=4a74c9&style=flat" alt="Profile views"/>
 
 </div>
 
-<br/>
+### At a glance
 
-```console
-vinay@github:~$ whoami
-vinay // builder, product thinker
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=32fe190f"/><img src="assets/stats.svg?v=b200ac1b" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
-vinay@github:~$ cat now.txt
-open source tools, desktop apps, and a lot of late night experiments
+### Featured
 
-vinay@github:~$ ls projects/
-TreeMap-Disk-Visualizer/   EnvVault/   (and a few things not public yet)
-```
+<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/treemap-dark.gif?v=1033a88e"/><img src="assets/media/treemap.gif?v=a9cdc159" alt="TreeMap scanning a disk" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/media/cinematic-city-dark.gif?v=a7e1ee04"/><img src="assets/media/cinematic-city.gif?v=2e6b59f0" alt="Cinematic City, a film of Manhattan built with code in Blender" width="49%"/></picture></a>
 
-<br/>
+### Top repositories
 
-<div align="center">
+<!-- top-repos:start -->
+<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=04c8dfd6"/><img src="assets/repo-1.svg?v=d0eb1b86" alt="TreeMap-Disk-Visualizer, 1,432 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=c854b18f"/><img src="assets/repo-2.svg?v=71b45c26" alt="cinematic-city-blender, 492 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/AeroNav3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg?v=dd0b8d40"/><img src="assets/repo-3.svg?v=ffc40c75" alt="AeroNav3D, 2 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/TreeMap-Landing-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg?v=ec4317c6"/><img src="assets/repo-4.svg?v=24d4e239" alt="TreeMap-Landing-Page, 2 stars" width="49%"/></picture></a>
+<!-- top-repos:end -->
 
-## Live feed
+### Languages
 
-<sub>Everything in this section is regenerated from the GitHub API every hour by a GitHub Action. No stale screenshots.</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=bbbf5326"/><img src="assets/languages.svg?v=dd4ce9bb" alt="Languages across my original public repos" width="100%"/></picture>
 
-<img src="assets/terminal.svg" alt="live terminal" width="100%"/>
-<br/><br/>
-<img src="assets/stats.svg" alt="GitHub stats" width="100%"/>
-<br/><br/>
-<img src="assets/repos.svg" alt="Top repositories" width="100%"/>
-<br/><br/>
-<img src="assets/binary.svg" alt="Stats in binary" width="100%"/>
-<br/><br/>
-<img src="assets/langs.svg" alt="Languages" width="100%"/>
-<br/><br/>
-<img src="assets/activity.svg" alt="Commit activity" width="100%"/>
+### Contributions
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=70c8c82f"/><img src="assets/calendar.svg?v=3b20fa38" alt="Contribution calendar for the past year" width="100%"/></picture>
 
-## Bit arcade
-
-<sub>Both games play themselves. Spectator mode only.</sub>
-
-<table align="center">
-<tr>
-<td><img src="assets/pong.svg" alt="autoplay pong" width="420"/></td>
-<td><img src="assets/invaders.svg" alt="bit invaders" width="420"/></td>
-</tr>
-</table>
-
-<br/>
-
-## The snake is hungry
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"/>
-  <img src="assets/snake.svg" alt="contribution snake" width="100%"/>
-</picture>
-
-<br/>
-
-## Tech stack
-
-<sub>Based on the languages in my repos. Icon names: <a href="https://skillicons.dev">skillicons.dev</a></sub>
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,rust,html,css,git,github&theme=dark&perline=8" alt="tech stack"/>
-
-<br/><br/>
-
-## Streak
-
-<img src="https://streak-stats.demolab.com?user=Prithvi-Web&theme=dark&hide_border=false&background=000000&ring=30D158&fire=30D158&currStreakNum=EAFFF0&currStreakLabel=30D158&sideNums=EAFFF0&sideLabels=30D158&dates=5FAE7A&stroke=0F3D1C&border=0F3D1C" alt="streak" width="70%"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=30d158&height=110&section=footer" width="100%" alt=""/>
-
-</div>
+<sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>

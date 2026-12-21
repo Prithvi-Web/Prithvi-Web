@@ -2,21 +2,23 @@ name: Update profile README
 
 on:
   schedule:
-    - cron: "0 * * * *"      # every hour, GitHub's practical minimum is about 5 minutes
+    - cron: "17 * * * *"     # hourly, off the top of the hour when GitHub's runners are busiest
   workflow_dispatch:         # run it by hand from the Actions tab
   push:
-    branches: [main, new-readme]
+    branches: [main]
+    paths: ["readme_gen/**", "tests/**", ".github/workflows/**"]
 
 permissions:
   contents: write
 
 concurrency:
   group: profile-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 
@@ -24,27 +26,35 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Optional: add a classic PAT named METRICS_TOKEN (scopes: read:user, repo)
-      # as a repo secret to include private contributions. Falls back to the
-      # built-in token, which only sees public data.
-      - name: Render stat cards
+      - name: Test the generator
+        run: python -m unittest discover -s tests -v
+
+      # The built-in token on purpose: it sees exactly what any visitor sees. A personal
+      # token could add private contributions to the calendar that visitors cannot see.
+      - name: Render panels from live GitHub data
         env:
-          GH_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
-        run: python update_stats.py
+        run: python -m readme_gen.build --save "$RUNNER_TEMP/github.json"
 
-      - name: Render contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            assets/snake.svg?color_snake=#0a84ff&color_dots=#1c1c1e,#0e4429,#006d32,#26a641,#39d353
-            assets/snake-dark.svg?palette=github-dark
-
-      - name: Commit changes
+      # If someone pushes meanwhile, start again from their commit and rebuild from the same
+      # saved data, so the README's ?v= stamps always match the files actually pushed.
+      - name: Commit if anything changed
+        env:
+          GH_LOGIN: ${{ github.repository_owner }}
         run: |
           git config user.name "profile-bot"
           git config user.email "profile-bot@users.noreply.github.com"
-          git add assets
-          git diff --cached --quiet || git commit -m "chore: refresh live stats"
-          git push
+          for attempt in 1 2 3; do
+            git add assets README.md
+            if git diff --cached --quiet; then echo "No change."; exit 0; fi
+            git commit -q -m "chore: refresh live stats"
+            if git push; then exit 0; fi
+            echo "Push rejected (attempt $attempt); rebuilding on the latest main."
+            sleep $((attempt * 5))
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python -m readme_gen.build --from "$RUNNER_TEMP/github.json" || { echo "Rebuild failed." >&2; exit 1; }
+          done
+          echo "Gave up after 3 attempts." >&2
+          exit 1
