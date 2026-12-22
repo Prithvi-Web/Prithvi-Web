@@ -8,7 +8,7 @@
 
 ### At a glance
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9ffe3623"/><img src="assets/stats.svg?v=116c7f82" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=59e1e021"/><img src="assets/stats.svg?v=2806e51d" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
 ### Featured
 
@@ -19,17 +19,17 @@
 
 <!-- top-repos:start -->
 <a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=04c8dfd6"/><img src="assets/repo-1.svg?v=d0eb1b86" alt="TreeMap-Disk-Visualizer, 1,432 stars" width="49%"/></picture></a>
-<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=c854b18f"/><img src="assets/repo-2.svg?v=71b45c26" alt="cinematic-city-blender, 492 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=4275880d"/><img src="assets/repo-2.svg?v=00e8fc5b" alt="cinematic-city-blender, 509 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/AeroNav3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg?v=dd0b8d40"/><img src="assets/repo-3.svg?v=ffc40c75" alt="AeroNav3D, 2 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/TreeMap-Landing-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg?v=ec4317c6"/><img src="assets/repo-4.svg?v=24d4e239" alt="TreeMap-Landing-Page, 2 stars" width="49%"/></picture></a>
 <!-- top-repos:end -->
 
 ### Languages
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=bbbf5326"/><img src="assets/languages.svg?v=dd4ce9bb" alt="Languages across my original public repos" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=45384f24"/><img src="assets/languages.svg?v=e32a1089" alt="Languages across my original public repos" width="100%"/></picture>
 
 ### Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=5af4f133"/><img src="assets/calendar.svg?v=20c0dbc4" alt="Contribution calendar for the past year" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=1c89289b"/><img src="assets/calendar.svg?v=70a3821c" alt="Contribution calendar for the past year" width="100%"/></picture>
 
 <sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>
