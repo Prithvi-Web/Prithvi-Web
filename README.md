@@ -8,7 +8,7 @@
 
 ### At a glance
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9b016682"/><img src="assets/stats.svg?v=8b02f7e6" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=7d70e333"/><img src="assets/stats.svg?v=9af7f316" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
 ### Featured
 
@@ -18,8 +18,8 @@
 ### Top repositories
 
 <!-- top-repos:start -->
-<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=d8075033"/><img src="assets/repo-1.svg?v=d9f0b4a6" alt="TreeMap-Disk-Visualizer, 1,431 stars" width="49%"/></picture></a>
-<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=aef438a9"/><img src="assets/repo-2.svg?v=8477f0ed" alt="cinematic-city-blender, 526 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=4cf1a677"/><img src="assets/repo-1.svg?v=f2f22448" alt="TreeMap-Disk-Visualizer, 1,433 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=3e964090"/><img src="assets/repo-2.svg?v=3d19b045" alt="cinematic-city-blender, 530 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/AeroNav3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg?v=dd0b8d40"/><img src="assets/repo-3.svg?v=ffc40c75" alt="AeroNav3D, 2 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/TreeMap-Landing-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg?v=ec4317c6"/><img src="assets/repo-4.svg?v=24d4e239" alt="TreeMap-Landing-Page, 2 stars" width="49%"/></picture></a>
 <!-- top-repos:end -->
