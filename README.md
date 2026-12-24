@@ -30,6 +30,6 @@
 
 ### Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=062b4a6b"/><img src="assets/calendar.svg?v=b1632746" alt="Contribution calendar for the past year" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=5983e395"/><img src="assets/calendar.svg?v=205c226d" alt="Contribution calendar for the past year" width="100%"/></picture>
 
 <sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>
