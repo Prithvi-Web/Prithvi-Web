@@ -8,7 +8,7 @@
 
 ### At a glance
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=7c9a02b2"/><img src="assets/stats.svg?v=f1b2ef04" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=03ac6401"/><img src="assets/stats.svg?v=44e7c842" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
 ### Featured
 
@@ -18,8 +18,8 @@
 ### Top repositories
 
 <!-- top-repos:start -->
-<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=8fc0a3f3"/><img src="assets/repo-1.svg?v=ddd235fd" alt="TreeMap-Disk-Visualizer, 1,437 stars" width="49%"/></picture></a>
-<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=b048ddd8"/><img src="assets/repo-2.svg?v=66df07cd" alt="cinematic-city-blender, 648 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=57ad73c7"/><img src="assets/repo-1.svg?v=10fd3130" alt="TreeMap-Disk-Visualizer, 1,437 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=419ffe5f"/><img src="assets/repo-2.svg?v=969e5644" alt="cinematic-city-blender, 662 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/AeroNav3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg?v=dd0b8d40"/><img src="assets/repo-3.svg?v=ffc40c75" alt="AeroNav3D, 2 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/TreeMap-Landing-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg?v=ec4317c6"/><img src="assets/repo-4.svg?v=24d4e239" alt="TreeMap-Landing-Page, 2 stars" width="49%"/></picture></a>
 <!-- top-repos:end -->
@@ -30,6 +30,6 @@
 
 ### Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=2bddc83b"/><img src="assets/calendar.svg?v=33e80f87" alt="Contribution calendar for the past year" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=43ea4f6d"/><img src="assets/calendar.svg?v=4307b42d" alt="Contribution calendar for the past year" width="100%"/></picture>
 
 <sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>
