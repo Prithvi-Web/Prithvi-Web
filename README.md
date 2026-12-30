@@ -8,7 +8,7 @@
 
 ### At a glance
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9854f779"/><img src="assets/stats.svg?v=0f01bfe0" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=4078ab82"/><img src="assets/stats.svg?v=6dedce18" alt="Stars, contributions, public repos and followers, live from GitHub" width="100%"/></picture>
 
 ### Featured
 
@@ -19,7 +19,7 @@
 
 <!-- top-repos:start -->
 <a href="https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-dark.svg?v=57ad73c7"/><img src="assets/repo-1.svg?v=10fd3130" alt="TreeMap-Disk-Visualizer, 1,437 stars" width="49%"/></picture></a>
-<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=4fbfb77c"/><img src="assets/repo-2.svg?v=2b487406" alt="cinematic-city-blender, 692 stars" width="49%"/></picture></a>
+<a href="https://github.com/Prithvi-Web/cinematic-city-blender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-dark.svg?v=55a731c2"/><img src="assets/repo-2.svg?v=165f3bfe" alt="cinematic-city-blender, 694 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/AeroNav3D"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-dark.svg?v=dd0b8d40"/><img src="assets/repo-3.svg?v=ffc40c75" alt="AeroNav3D, 2 stars" width="49%"/></picture></a>
 <a href="https://github.com/Prithvi-Web/TreeMap-Landing-Page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-4-dark.svg?v=ec4317c6"/><img src="assets/repo-4.svg?v=24d4e239" alt="TreeMap-Landing-Page, 2 stars" width="49%"/></picture></a>
 <!-- top-repos:end -->
@@ -30,6 +30,6 @@
 
 ### Contributions
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=43ea4f6d"/><img src="assets/calendar.svg?v=4307b42d" alt="Contribution calendar for the past year" width="100%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg?v=8c75d169"/><img src="assets/calendar.svg?v=83c1b840" alt="Contribution calendar for the past year" width="100%"/></picture>
 
 <sub>Every number here comes from the GitHub API and refreshes each hour. Profile views are counted by <a href="https://komarev.com/ghpvc/">komarev</a>.</sub>
